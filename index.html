@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="btvyqiJp1qUjOLQlHlxSXRm8Pg6YucmrezaT8aWxwj0" />
   <title>OmniDocZ — Local-First Document Studio | NightmareZProtocol</title>
-  <meta name="description" content="The story and manifesto behind OmniDocZ and NightmareZProtocol: free, private, offline, multi-language desktop tools built as the opposite of freemium web apps.">
-  <meta property="og:title" content="OmniDocZ — The Opposite of Freemium">
-  <meta property="og:description" content="Free, private, offline PDF, OCR, image, and document tools for Windows. Built under NightmareZProtocol.">
+  <meta name="description" content="OmniDocZ is a free, private, offline Windows app for PDFs, spreadsheets (XLSX/ODS), Word/ODT documents, local AI OCR, images, and file security—built under NightmareZProtocol.">
+  <meta property="og:title" content="OmniDocZ — Local-First Document Studio">
+  <meta property="og:description" content="Free, private, offline Windows studio for PDFs, spreadsheets, documents, local AI OCR, image tools, and AES-256 file security. Built under NightmareZProtocol.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nightmare13123.github.io/OmniDocZ/">
   <link rel="icon" type="image/png" href="app_logo.png">
@@ -53,7 +53,7 @@
     }
 
     .container {
-      max-width: 820px;
+      max-width: 840px;
       margin: 0 auto;
       padding: 0 24px;
     }
@@ -160,7 +160,7 @@
     .subtitle {
       font-size: 1.12rem;
       color: var(--muted);
-      max-width: 660px;
+      max-width: 680px;
       margin-bottom: 30px;
     }
 
@@ -225,7 +225,13 @@
       font-size: 1.45rem;
       letter-spacing: -0.015em;
       color: #f8fafc;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 22px;
+      max-width: 680px;
     }
 
     p {
@@ -241,31 +247,43 @@
       color: #f8fafc;
     }
 
-    /* Principles Grid */
+    /* Grids & Cards */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 16px;
       margin-top: 8px;
+    }
+
+    .grid-compact {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 20px 22px;
+      transition: border-color 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: #334a73;
     }
 
     .card h3 {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       color: #f8fafc;
       margin-bottom: 8px;
     }
 
     .card p {
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       color: var(--muted);
       margin-bottom: 0;
+      line-height: 1.6;
     }
 
     /* Quote / Callout */
@@ -274,7 +292,7 @@
       border-left: 3px solid var(--accent);
       border-radius: 0 var(--radius) var(--radius) 0;
       padding: 18px 22px;
-      margin: 24px 0;
+      margin: 22px 0 24px;
       color: #e2e8f0;
       font-size: 1rem;
     }
@@ -334,7 +352,7 @@
       </div>
       <h1 data-i18n="hero_title">Everyday document tools shouldn't live behind paywalls.</h1>
       <p class="subtitle" data-i18n="hero_sub">
-        OmniDocZ is a free, private, offline Windows app for PDFs, scans, images, and documents—built as the direct opposite of freemium web tools.
+        OmniDocZ is a free, private, offline Windows app for PDFs, spreadsheets, documents, scans, and images—built as the direct opposite of freemium web tools.
       </p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/Nightmare13123/OmniDocZ/releases/latest" data-i18n="cta_download">
@@ -347,6 +365,51 @@
       <p class="meta-strip" data-i18n="meta_strip">
         Windows 10 / 11 (64-bit) · Free and ad-free · 100% local processing · 6 languages
       </p>
+    </section>
+
+    <section>
+      <h2 data-i18n="cap_heading">What's inside</h2>
+      <p class="section-intro" data-i18n="cap_intro">
+        One offline workspace covering the daily document tasks people normally scatter across half a dozen websites.
+      </p>
+      <div class="grid-compact">
+        <div class="card">
+          <h3 data-i18n="cap1_t">PDFs & Documents</h3>
+          <p data-i18n="cap1_p">
+            Edit native or scanned text in place, sign and fill forms (with optional PAdES sealing), and convert offline between PDF, DOCX, and ODT.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cap2_t">Spreadsheets (Excel Mode)</h3>
+          <p data-i18n="cap2_p">
+            Fast virtualized grid for XLSX, ODS, and CSV with formulas, data cleanup, table recovery from PDFs/docs, and paginated PDF preview.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cap3_t">Local AI & OCR</h3>
+          <p data-i18n="cap3_p">
+            Auto-crop and deskew scans, create searchable PDFs, and extract formatted text and tables using an optional SHA-256-verified offline AI engine.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cap4_t">Image Studio</h3>
+          <p data-i18n="cap4_p">
+            Batch AI background removal, manual edge cleanup, line-art outlines and silhouettes, and printable A4 contact sheets or albums.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cap5_t">Security & Privacy</h3>
+          <p data-i18n="cap5_p">
+            AES-256 encryption and unlock across PDF, Office, ODF, and images, permanent text/image redaction, and XMP/EXIF/GPS metadata cleanup.
+          </p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cap6_t">Extract, Merge & Dual-Batch</h3>
+          <p data-i18n="cap6_p">
+            Visually extract or merge mixed files, run two independent batch queues at once, and hit exact MB size limits without losing editability.
+          </p>
+        </div>
+      </div>
     </section>
 
     <section>
@@ -374,7 +437,7 @@
         <div class="card">
           <h3 data-i18n="c1_t">Private and offline by default</h3>
           <p data-i18n="c1_p">
-            Your documents, IDs, forms, and photos never need to touch a stranger's server just to be merged, compressed, edited, or OCR'd. Processing happens on your own PC.
+            Your documents, spreadsheets, IDs, forms, and photos never need to touch a stranger's server just to be merged, compressed, edited, or OCR'd. Processing happens on your own PC.
           </p>
         </div>
         <div class="card">
@@ -392,7 +455,7 @@
         <div class="card">
           <h3 data-i18n="c4_t">Built for real daily use</h3>
           <p data-i18n="c4_p">
-            I still use OmniDocZ myself every day, which forces me to hold a high standard for reliability. (It also explains why Excel mode is still in beta—I've honestly never used Excel!)
+            I still use OmniDocZ myself every day, which forces me to hold a high standard for reliability—every feature, from PDF editing to spreadsheets and local AI tools, is refined around real workflows rather than demos.
           </p>
         </div>
       </div>
@@ -401,10 +464,10 @@
     <section>
       <h2 data-i18n="future_heading">Honest engineering & what's next</h2>
       <p data-i18n="future_p1">
-        Because OmniDocZ grew organically out of a quick Tkinter script—unlike later projects such as <strong>MetashieldZ</strong>, which was designed for public distribution from day one—it kept a classic, utilitarian look. Functionality has always come first for me, though migrating the interface to <strong>PySide6</strong> is on the table once the core reaches the level I want, depending on community support.
+        Because OmniDocZ grew organically out of a quick Tkinter script—unlike later projects such as <a href="https://github.com/Nightmare13123/MetaShieldZ"><strong>MetaShieldZ</strong></a>, which was designed for public distribution from day one—it kept a classic, utilitarian look. Functionality has always come first for me, though migrating the interface to <strong>PySide6</strong> is on the table once the core reaches the level I want, depending on community support.
       </p>
       <p data-i18n="future_p2">
-        Building OmniDocZ as my first public GitHub project—with its own updater, offline AI engine, and multi-format workflow—has taught me far more than coursework alone ever could. Right now, my focus is making OmniDocZ the solid heart of the NightmareZProtocol ecosystem: free, private, and unlimited, today and going forward.
+        Building OmniDocZ as my first public GitHub project—with its own updater, offline AI engine, spreadsheet workspace, and multi-format workflow—has taught me far more than coursework alone ever could. Right now, my focus is making OmniDocZ the solid heart of the NightmareZProtocol ecosystem: free, private, and unlimited, today and going forward.
       </p>
     </section>
   </main>
@@ -412,7 +475,7 @@
   <footer>
     <div class="container footer-inner">
       <div data-i18n="footer_credit">
-        Built by <strong>NightmareZDev</strong> · Part of <strong>NightmareZProtocol</strong>
+        Built by <a href="https://github.com/Nightmare13123"><strong>NightmareZDev</strong></a> · Part of <strong>NightmareZProtocol</strong>
       </div>
       <div class="footer-links">
         <a href="https://github.com/Nightmare13123/OmniDocZ" data-i18n="f_repo">GitHub Repository</a>
@@ -428,10 +491,24 @@
         title: "OmniDocZ — Local-First Document Studio | NightmareZProtocol",
         pill: "NightmareZProtocol · Local-First Software",
         hero_title: "Everyday document tools shouldn't live behind paywalls.",
-        hero_sub: "OmniDocZ is a free, private, offline Windows app for PDFs, scans, images, and documents—built as the direct opposite of freemium web tools.",
+        hero_sub: "OmniDocZ is a free, private, offline Windows app for PDFs, spreadsheets, documents, scans, and images—built as the direct opposite of freemium web tools.",
         cta_download: "Download Latest Release (.exe)",
         cta_github: "View OmniDocZ on GitHub",
         meta_strip: "Windows 10 / 11 (64-bit) · Free and ad-free · 100% local processing · 6 languages",
+        cap_heading: "What's inside",
+        cap_intro: "One offline workspace covering the daily document tasks people normally scatter across half a dozen websites.",
+        cap1_t: "PDFs & Documents",
+        cap1_p: "Edit native or scanned text in place, sign and fill forms (with optional PAdES sealing), and convert offline between PDF, DOCX, and ODT.",
+        cap2_t: "Spreadsheets (Excel Mode)",
+        cap2_p: "Fast virtualized grid for XLSX, ODS, and CSV with formulas, data cleanup, table recovery from PDFs/docs, and paginated PDF preview.",
+        cap3_t: "Local AI & OCR",
+        cap3_p: "Auto-crop and deskew scans, create searchable PDFs, and extract formatted text and tables using an optional SHA-256-verified offline AI engine.",
+        cap4_t: "Image Studio",
+        cap4_p: "Batch AI background removal, manual edge cleanup, line-art outlines and silhouettes, and printable A4 contact sheets or albums.",
+        cap5_t: "Security & Privacy",
+        cap5_p: "AES-256 encryption and unlock across PDF, Office, ODF, and images, permanent text/image redaction, and XMP/EXIF/GPS metadata cleanup.",
+        cap6_t: "Extract, Merge & Dual-Batch",
+        cap6_p: "Visually extract or merge mixed files, run two independent batch queues at once, and hit exact MB size limits without losing editability.",
         origin_heading: "How it started",
         origin_p1: "OmniDocZ wasn't planned as a big project. Its very first \"version\" was a tiny script to invert the colors of a document—someone asked me for help with a file stuck on a black background (one of those weird dark-mode phone glitches). Thinking they might ask again, I wrapped it in a quick Tkinter window. They never asked again.",
         origin_p2: "For a while, that script just sat there. Then I remembered a frustrating moment from before I started studying Software Engineering: I needed to fill out and submit a form, had no printer ink to print, write, and scan it, so I uploaded a document full of sensitive information to a web tool. Editing it was painful, and when I finally finished and hit export, it demanded payment. Back then, I didn't have the experience to realize solving it myself wasn't impossible.",
@@ -440,29 +517,43 @@
         manifesto_heading: "The NightmareZProtocol Manifesto",
         callout: "NightmareZProtocol can be summed up in one idea: being the exact opposite of freemium software.",
         c1_t: "Private and offline by default",
-        c1_p: "Your documents, IDs, forms, and photos never need to touch a stranger's server just to be merged, compressed, edited, or OCR'd. Processing happens on your own PC.",
+        c1_p: "Your documents, spreadsheets, IDs, forms, and photos never need to touch a stranger's server just to be merged, compressed, edited, or OCR'd. Processing happens on your own PC.",
         c2_t: "Free, unlimited, no dark patterns",
         c2_p: "No surprise paywalls at export, no \"3 files per day\" counters, no accounts, and no ads. As a student, I'd rather build useful tools and contribute than lock basics behind subscriptions.",
         c3_t: "No app born English-only",
         c3_p: "Spanish speakers—and everyday users or older adults around the world—are constantly overlooked by software. Every tool I build ships with multi-language support from the start.",
         c4_t: "Built for real daily use",
-        c4_p: "I still use OmniDocZ myself every day, which forces me to hold a high standard for reliability. (It also explains why Excel mode is still in beta—I've honestly never used Excel!)",
+        c4_p: "I still use OmniDocZ myself every day, which forces me to hold a high standard for reliability—every feature, from PDF editing to spreadsheets and local AI tools, is refined around real workflows rather than demos.",
         future_heading: "Honest engineering & what's next",
-        future_p1: "Because OmniDocZ grew organically out of a quick Tkinter script—unlike later projects such as <strong>MetashieldZ</strong>, which was designed for public distribution from day one—it kept a classic, utilitarian look. Functionality has always come first for me, though migrating the interface to <strong>PySide6</strong> is on the table once the core reaches the level I want, depending on community support.",
-        future_p2: "Building OmniDocZ as my first public GitHub project—with its own updater, offline AI engine, and multi-format workflow—has taught me far more than coursework alone ever could. Right now, my focus is making OmniDocZ the solid heart of the NightmareZProtocol ecosystem: free, private, and unlimited, today and going forward.",
-        footer_credit: "Built by <strong>NightmareZDev</strong> · Part of <strong>NightmareZProtocol</strong>",
+        future_p1: "Because OmniDocZ grew organically out of a quick Tkinter script—unlike later projects such as <a href=\"https://github.com/Nightmare13123/MetaShieldZ\"><strong>MetaShieldZ</strong></a>, which was designed for public distribution from day one—it kept a classic, utilitarian look. Functionality has always come first for me, though migrating the interface to <strong>PySide6</strong> is on the table once the core reaches the level I want, depending on community support.",
+        future_p2: "Building OmniDocZ as my first public GitHub project—with its own updater, offline AI engine, spreadsheet workspace, and multi-format workflow—has taught me far more than coursework alone ever could. Right now, my focus is making OmniDocZ the solid heart of the NightmareZProtocol ecosystem: free, private, and unlimited, today and going forward.",
+        footer_credit: "Built by <a href=\"https://github.com/Nightmare13123\"><strong>NightmareZDev</strong></a> · Part of <strong>NightmareZProtocol</strong>",
         f_repo: "GitHub Repository",
         f_releases: "Latest Release",
         f_kofi: "Support on Ko-fi"
       },
       es: {
-        title: "OmniDocZ — Manifiesto y Origen | NightmareZProtocol",
+        title: "OmniDocZ — Suite Local de Documentos | NightmareZProtocol",
         pill: "NightmareZProtocol · Software Local-First",
         hero_title: "Las herramientas de documentos no deberían vivir detrás de muros de pago.",
-        hero_sub: "OmniDocZ es una aplicación de escritorio gratuita, privada y sin conexión para editar PDFs, escaneos, imágenes y documentos en Windows—pensada como el opuesto exacto del software freemium.",
+        hero_sub: "OmniDocZ es una aplicación de escritorio gratuita, privada y sin conexión para trabajar con PDFs, hojas de cálculo, documentos, escaneos e imágenes en Windows—pensada como el opuesto exacto del software freemium.",
         cta_download: "Descargar última versión (.exe)",
         cta_github: "Ver OmniDocZ en GitHub",
         meta_strip: "Windows 10 / 11 (64 bits) · Gratis y sin anuncios · Procesamiento 100% local · 6 idiomas",
+        cap_heading: "Qué incluye",
+        cap_intro: "Un solo espacio local que reúne las tareas cotidianas de documentos que normalmente terminan repartidas en media docena de páginas web.",
+        cap1_t: "PDFs y Documentos",
+        cap1_p: "Edita texto nativo o escaneado directamente sobre la página, firma y llena formularios (con sellado PAdES opcional) y convierte sin conexión entre PDF, DOCX y ODT.",
+        cap2_t: "Hojas de cálculo (Modo Excel)",
+        cap2_p: "Cuadrícula virtualizada rápida para XLSX, ODS y CSV con fórmulas, limpieza de datos, recuperación de tablas desde PDFs o documentos y vista previa paginada a PDF.",
+        cap3_t: "IA Local y OCR",
+        cap3_p: "Recorta y endereza escaneos automáticamente, genera PDFs con texto seleccionable y extrae texto y tablas con formato mediante un motor de IA local opcional verificado por SHA-256.",
+        cap4_t: "Estudio de Imágenes",
+        cap4_p: "Eliminación de fondos por lotes con IA, retoque manual de bordes, contornos y siluetas, y armado de hojas A4 listas para imprimir.",
+        cap5_t: "Seguridad y Privacidad",
+        cap5_p: "Cifrado AES-256 y desbloqueo para PDF, Office, ODF e imágenes, censura permanente de texto o áreas sensibles y limpieza de metadatos XMP, EXIF y GPS.",
+        cap6_t: "Extraer, Unir y Doble Lote",
+        cap6_p: "Extrae o combina archivos mixtos de forma visual, ejecuta dos colas por lotes independientes a la vez y ajusta un peso máximo exacto en MB sin perder edición.",
         origin_heading: "Cómo empezó todo",
         origin_p1: "OmniDocZ no nació planeado como un gran proyecto. Su primera «versión» fue un script pequeño para invertir los colores de un documento: alguien me pidió ayuda con un archivo que tenía el fondo negro (ese fallo raro de algunos teléfonos en modo oscuro). Pensando que podría volver a pedírmelo, le armé una interfaz rápida en Tkinter. Nunca volvió a pedirlo.",
         origin_p2: "Durante un tiempo ese script se quedó guardado, hasta que recordé una mala experiencia de antes de entrar a la carrera de Ingeniería en Software: necesitaba entregar un formulario contestado y no tenía tinta para imprimir, llenarlo y escanearlo. Subí el archivo con información sensible a una página web, editarlo fue horrible y, cuando por fin terminé y quise exportar, me pidió pagar. En aquel momento no tenía experiencia para pensar que resolverlo programando no era imposible.",
@@ -471,17 +562,17 @@
         manifesto_heading: "El manifiesto de NightmareZProtocol",
         callout: "NightmareZProtocol se puede resumir en una sola idea: ser el opuesto exacto de los sistemas freemium.",
         c1_t: "Privado y local por defecto",
-        c1_p: "Tus documentos, formularios, identificaciones y fotos no tienen por qué pasar por servidores ajenos solo para unirlos, comprimirlos, editarlos o pasarles OCR. Todo se procesa en tu PC.",
+        c1_p: "Tus documentos, hojas de cálculo, formularios, identificaciones y fotos no tienen por qué pasar por servidores ajenos solo para unirlos, comprimirlos, editarlos o pasarles OCR. Todo se procesa en tu PC.",
         c2_t: "Gratuito, ilimitado y sin trampas",
         c2_p: "Sin muros de pago sorpresa al exportar, sin límites diarios, sin cuentas y sin anuncios. Siendo estudiante, me interesa más aportar herramientas útiles que cobrar por lo básico.",
         c3_t: "Ninguna app nace solo en inglés",
         c3_p: "A la comunidad hispanohablante —y especialmente a usuarios cotidianos y adultos— casi nunca se les toma en cuenta en el software. Por eso cada app que desarrollo incluye varios idiomas desde el principio.",
         c4_t: "Hecho para usarse a diario",
-        c4_p: "Sigo usando OmniDocZ todos los días para mis propias necesidades, lo que me obliga a mantener un buen estándar. (Y eso explica por qué el modo Excel sigue en beta: ¡nunca he usado Excel!)",
+        c4_p: "Sigo usando OmniDocZ todos los días, lo que me obliga a mantener un estándar alto de estabilidad: cada función, desde la edición de PDFs hasta las hojas de cálculo y las herramientas de IA local, se pule en flujos reales y no solo para demos.",
         future_heading: "Ingeniería honesta y lo que viene",
-        future_p1: "Como OmniDocZ creció orgánicamente desde un script en Tkinter —a diferencia de proyectos posteriores como <strong>MetashieldZ</strong>, pensado desde el primer día para distribuirse— conservó una estética clásica y funcional. Para mí lo importante siempre ha sido que funcione bien, aunque migrar la interfaz a <strong>PySide6</strong> es una posibilidad una vez que el núcleo alcance el nivel que busco, dependiendo también del apoyo que reciba el proyecto.",
-        future_p2: "Llevar OmniDocZ como mi primer proyecto público en GitHub —con gestor de versiones, motor de IA local y soporte multiformato— me ha enseñado mucho más que solo la carrera. Por ahora mi enfoque es consolidarlo como el corazón de NightmareZProtocol: un ecosistema que es y seguirá siendo gratuito, privado e ilimitado.",
-        footer_credit: "Desarrollado por <strong>NightmareZDev</strong> · Parte de <strong>NightmareZProtocol</strong>",
+        future_p1: "Como OmniDocZ creció orgánicamente desde un script en Tkinter —a diferencia de proyectos posteriores como <a href=\"https://github.com/Nightmare13123/MetaShieldZ\"><strong>MetaShieldZ</strong></a>, pensado desde el primer día para distribuirse— conservó una estética clásica y funcional. Para mí lo importante siempre ha sido que funcione bien, aunque migrar la interfaz a <strong>PySide6</strong> es una posibilidad una vez que el núcleo alcance el nivel que busco, dependiendo también del apoyo que reciba el proyecto.",
+        future_p2: "Llevar OmniDocZ como mi primer proyecto público en GitHub —con gestor de versiones, motor de IA local, editor de hojas de cálculo y soporte multiformato— me ha enseñado mucho más que solo la carrera. Por ahora mi enfoque es consolidarlo como el corazón de NightmareZProtocol: un ecosistema que es y seguirá siendo gratuito, privado e ilimitado.",
+        footer_credit: "Desarrollado por <a href=\"https://github.com/Nightmare13123\"><strong>NightmareZDev</strong></a> · Parte de <strong>NightmareZProtocol</strong>",
         f_repo: "Repositorio en GitHub",
         f_releases: "Última versión",
         f_kofi: "Apoyar en Ko-fi"
@@ -496,8 +587,12 @@
         const key = el.getAttribute("data-i18n");
         if (t[key]) el.innerHTML = t[key];
       });
-      document.getElementById("btn-en").classList.toggle("active", lang === "en");
-      document.getElementById("btn-es").classList.toggle("active", lang === "es");
+      const btnEn = document.getElementById("btn-en");
+      const btnEs = document.getElementById("btn-es");
+      btnEn.classList.toggle("active", lang === "en");
+      btnEs.classList.toggle("active", lang === "es");
+      btnEn.setAttribute("aria-pressed", lang === "en");
+      btnEs.setAttribute("aria-pressed", lang === "es");
       try {
         localStorage.setItem("omnidocz_lang", lang);
       } catch (e) {}
